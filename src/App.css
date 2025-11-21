@@ -1,0 +1,72 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: whitesmoke;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: black;
+}
+.todolist{
+    background-color: rgb(161, 118, 202);
+    padding: 25px;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+h1{
+    color: black;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: x-large;    
+}
+.input-container{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.input-container input[type="text"]{
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid black;
+    font-size: 1rem;
+}
+.add-btn{
+    padding: 10px 20px;
+    color: black;
+    cursor: pointer;
+    font-size: 1rem;
+}
+.todo-list{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+.todo-list li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    background-color: lightsteelblue;
+    margin-bottom: 10px;
+    cursor: pointer;
+    word-break: break-word;
+}
+.todo-list li span{
+    flex-grow: 1;
+    margin-right: 10px;
+}
+.todo-list li.completed span{
+    text-decoration: line-through;
+    color: gray;
+}
+.delete-btn{
+    padding: 6px 12px;
+    background-color: rgb(245, 71, 71);
+    color: black;
+    border: none;
+}
